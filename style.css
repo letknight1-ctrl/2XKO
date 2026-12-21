@@ -26,3 +26,48 @@ body {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 70px;
+  padding: 0 32px;
+  background-color: rgba(13, 17, 23, 0.85);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+nav ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+
+nav li a {
+  display: block;
+  padding: 8px 16px;
+  color: #e6edf3;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transform: skewX(-5deg);
+}
+
+nav li a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+nav li a.active {
+  background-color: #e6edf3;
+  color: #0d1117;
+}
