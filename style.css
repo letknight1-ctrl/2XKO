@@ -8,13 +8,15 @@
 
 body {
   margin: 0;
-  padding: 40px 20px;
+  padding: 110px 20px 40px;
   background-color: #0d1117;
   color: #e6edf3;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  texxt-align: center;
   min-height: 100vh;
 
   background-image: url("img/images\ \(12\).jpg");
@@ -70,4 +72,27 @@ nav li a:hover {
 nav li a.active {
   background-color: #e6edf3;
   color: #0d1117;
+}
+
+.content,
+.about {
+  max-width: 800px;
+  margin-bottom: 24px;
+}
+
+.about p {
+  line-height: 1.6;
+}
+
+.video h1 {
+  margin-bottom: 16px;
+}
+
+.video iframe {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin: 0 auto;
 }
