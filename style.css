@@ -37,7 +37,7 @@ nav {
   z-index: 100;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 24px;
   height: 70px;
   padding: 0 32px;
@@ -75,12 +75,14 @@ nav li a.active {
 }
 
 .content,
-.about {
+.about,
+.development {
   max-width: 800px;
   margin-bottom: 24px;
 }
 
-.about p {
+.about p,
+.development p {
   line-height: 1.6;
 }
 
