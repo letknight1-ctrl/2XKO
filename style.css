@@ -97,7 +97,8 @@ nav li a.active {
 .tournaments img {
   width: 100%;
   max-width: 700px;
-  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
   border-radius: 8px;
   margin-bottom: 16px;
 }
@@ -124,8 +125,100 @@ nav li a.active {
   margin: 0 auto;
 }
 
-.grid,
+.roster-wrapper {
+  width: 100%;
+  max-width: 1140px;
+  background-color: #000000;
+  padding: 20px, 16px, 28px;
+  box-shadow: 0 12px 32px rgb(0, 0, 0, 0.7);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3px;
+  background-color: #000000;
+  border: 3px solid #000000;
+  width: 100%;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  background-color: #111111;
+  transition: transform 0.15s ease, z-index 0s;
+}
+
+.card:hover {
+  outline: 3px solid #ffffff;
+  outline-offset: -3px;
+  z-index: 2;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.car:hover img {
+  transforms: scale(1.06)
+}
+
+.card h2 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 6px 6px;
+  font-size: 0.95rem;
+  font-family: "Pixelify Sans", sans-serif;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+}
+
+.roster-caption {
+  margin-top: 22px;
+  font-size: clamp(1.3rem, 3vw, 2.2rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
 .player-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1100px;
+  margin-top: 16px
+}
+
+.roster-caption {
+  margin-top: 22px;
+  font-size: clamp(1.3rem, 3vw, 2.2rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1100px;
+  margin-top: 16px;
+}
+
+.player-card {
   background-color: rgba(22, 27, 34, 0.85);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 8px;
@@ -133,18 +226,29 @@ nav li a.active {
   padding-bottom: 12px;
 }
 
-.card img,
 .player-card img {
   width: 100%;
-  aspect-ratio: 16/9;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
+  object-position: center top;
   display: block;
   margin-bottom: 10px;
 }
 
-.card h2,
 .player-card h2 {
   font-size: 1.1rem;
   font-family: "Pixelify Sans", sans-serif;
   letter-spacing: 0.5px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
