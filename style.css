@@ -76,7 +76,9 @@ nav li a.active {
 
 .content,
 .about,
-.development {
+.development,
+.tournaments,
+.player-section {
   max-width: 800px;
   margin-bottom: 24px;
 }
@@ -90,6 +92,29 @@ nav li a.active {
   margin-bottom: 16px;
 }
 
+.about img,
+.development img,
+.tournaments img {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.about h1,
+.development h1,
+.tournaments h1,
+.plater-section>h1 {
+  margin-bottom: 12px;
+}
+
+.about p,
+.development p,
+.tournaments p {
+  line-height: 1.6;
+}
+
 .video iframe {
   display: block;
   width: 100%;
@@ -97,4 +122,29 @@ nav li a.active {
   aspect-ratio: 16 / 9;
   height: auto;
   margin: 0 auto;
+}
+
+.grid,
+.player-grid {
+  background-color: rgba(22, 27, 34, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+
+.card img,
+.player-card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.card h2,
+.player-card h2 {
+  font-size: 1.1rem;
+  font-family: "Pixelify Sans", sans-serif;
+  letter-spacing: 0.5px;
 }
